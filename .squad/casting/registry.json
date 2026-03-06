@@ -1,0 +1,37 @@
+[
+  {
+    "persistent_name": "ripley",
+    "universe": "Alien",
+    "created_at": "2026-03-06T03:38:22.715Z",
+    "legacy_named": false,
+    "status": "active"
+  },
+  {
+    "persistent_name": "parker",
+    "universe": "Alien",
+    "created_at": "2026-03-06T03:38:22.715Z",
+    "legacy_named": false,
+    "status": "active"
+  },
+  {
+    "persistent_name": "hicks",
+    "universe": "Alien",
+    "created_at": "2026-03-06T03:38:22.715Z",
+    "legacy_named": false,
+    "status": "active"
+  },
+  {
+    "persistent_name": "vasquez",
+    "universe": "Alien",
+    "created_at": "2026-03-06T03:38:22.715Z",
+    "legacy_named": false,
+    "status": "active"
+  },
+  {
+    "persistent_name": "bishop",
+    "universe": "Alien",
+    "created_at": "2026-03-06T03:38:22.715Z",
+    "legacy_named": false,
+    "status": "active"
+  }
+]
