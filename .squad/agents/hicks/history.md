@@ -8,3 +8,4 @@
 ## Learnings
 
 - Initial team setup complete.
+- GitHub Pages is most reliable here when `npm run build` publishes `dist/` through a dedicated Actions deploy workflow on pushes to `main`.

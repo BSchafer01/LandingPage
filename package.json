@@ -1,0 +1,14 @@
+{
+  "name": "landing-page",
+  "version": "1.0.0",
+  "description": "Company landing page for AEC software development business",
+  "scripts": {
+    "dev": "npx serve src -l 3000",
+    "build": "node scripts/build.js",
+    "preview": "npx serve dist -l 8080"
+  },
+  "devDependencies": {
+    "@bradygaster/squad-cli": "^0.8.20",
+    "serve": "^14.2.1"
+  }
+}
